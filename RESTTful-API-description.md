@@ -60,7 +60,8 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: * Our API streamlines SEO data management, allowing users to fetch tailored data from a central database. A unique feature is that users only pay for the specific fields they request, rather than for the entire dataset. This cost-effective approach ensures that users pay only for the relevant data they pull, whether it's existing in the database or newly fetched. The system efficiently aggregates information for CRUD operations, offering SEO professionals affordable access to precisely the data they need.
+*
 
 ---
 
